@@ -22,7 +22,7 @@
     "@yapiops/db": "workspace:*"
   },
   "peerDependencies": {
-    "next": "^15.0.0"
+    "next": "^15.5.29"
   },
   "devDependencies": {
     "@yapiops/config": "workspace:*"

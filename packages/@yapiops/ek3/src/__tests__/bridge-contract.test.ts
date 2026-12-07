@@ -15,7 +15,7 @@ import { Ek3EtabsImportSchema, type EtabsImportPayload, mapEtabsToYapi } from '.
  */
 
 const FULL_BRIDGE_PAYLOAD: unknown = {
-  projectId: '00000000-0000-0000-0000-000000000001',
+  projectId: '00000000-0000-4000-8000-000000000001',
   source: 'desktop-bridge',
   bridgeVersion: '1.0.0-alpha.1',
   etabs: {
@@ -36,11 +36,11 @@ const FULL_BRIDGE_PAYLOAD: unknown = {
 
 const MERGE_BRIDGE_PAYLOAD: unknown = {
   ...(FULL_BRIDGE_PAYLOAD as Record<string, unknown>),
-  ek3FormId: '00000000-0000-0000-0000-0000000000aa',
+  ek3FormId: '00000000-0000-4000-8000-0000000000aa',
 };
 
 const PARTIAL_METADATA_PAYLOAD: unknown = {
-  projectId: '00000000-0000-0000-0000-000000000002',
+  projectId: '00000000-0000-4000-8000-000000000002',
   source: 'desktop-bridge',
   bridgeVersion: '1.0.0',
   etabs: {
@@ -50,7 +50,7 @@ const PARTIAL_METADATA_PAYLOAD: unknown = {
 };
 
 const EMPTY_METADATA_PAYLOAD: unknown = {
-  projectId: '00000000-0000-0000-0000-000000000003',
+  projectId: '00000000-0000-4000-8000-000000000003',
   source: 'desktop-bridge',
   bridgeVersion: '1.0.0',
   etabs: { fileName: 'sadece-isim.edb' },
