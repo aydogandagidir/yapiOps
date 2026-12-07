@@ -14,7 +14,7 @@
     "clean": "rimraf .turbo .next"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.9.0",
+    "@hookform/resolvers": "^5.2.2",
     "@radix-ui/react-dialog": "^1.1.2",
     "@radix-ui/react-dropdown-menu": "^2.1.2",
     "@radix-ui/react-label": "^2.1.0",
@@ -35,7 +35,7 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.453.0",
-    "next": "^15.0.0",
+    "next": "^15.5.29",
     "next-intl": "^3.21.1",
     "next-themes": "^0.3.0",
     "posthog-js": "^1.171.0",
@@ -46,7 +46,7 @@
     "sonner": "^1.5.0",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^3.23.8",
+    "zod": "^4.6.7",
     "zustand": "^5.0.0"
   },
   "devDependencies": {
@@ -59,7 +59,7 @@
     "@vitejs/plugin-react": "^4.3.3",
     "@yapiops/config": "workspace:*",
     "autoprefixer": "^10.4.20",
-    "eslint-config-next": "^15.0.0",
+    "eslint-config-next": "^15.5.29",
     "jsdom": "^25.0.1",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.14",

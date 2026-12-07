@@ -53,7 +53,7 @@ export default function SignupPage() {
           confirmPassword: z.string().min(8, t('errors.passwordMin')),
           orgName: z.string().min(2, t('errors.minChars', { min: 2 })),
           kvkkConsent: z.literal(true, {
-            errorMap: () => ({ message: t('errors.kvkkRequired') }),
+            message: t('errors.kvkkRequired'),
           }),
         })
         .refine((data) => data.password === data.confirmPassword, {
